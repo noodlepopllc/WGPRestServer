@@ -125,7 +125,9 @@ def main_worker():
             ],
             stdout=subprocess.PIPE,
             stderr=subprocess.STDOUT,
-            text=True
+            text=True,
+            encoding="utf-8",
+            errors="replace"
         )
 
         queue_completed = False
